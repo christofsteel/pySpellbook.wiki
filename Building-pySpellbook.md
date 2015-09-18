@@ -67,4 +67,4 @@ Install python3 and pip via MacPorts (or something similar) and follow the linux
 
     python3 cx.py bdist_dmg
 
-  * A dmg should now be in `bdist_dmg`
+  * A dmg should now be in `build`
