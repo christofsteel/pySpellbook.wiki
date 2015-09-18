@@ -10,7 +10,19 @@ First get a local copy of the prd page:
 
 Then run the importscript:
 
-    importPathfinder.py /path/to/paizo.com pathfinder.json
+    pySpellbook-importpathfinder /path/to/paizo.com pathfinder.json
+
+## Generate the german pathfinder prd dataset
+
+**WARNING:** The DPRD website is very slow. Downloading is not encuraged.
+
+Download the dprd with:
+
+    wget -m --no-parent http://prd.5footstep.de/
+
+Then run the importscript:
+
+    pySpellbook-importpathfinderDE /path/to/prd.5footstep.de pathfinderDE.json
 
 
 
