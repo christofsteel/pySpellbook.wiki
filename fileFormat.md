@@ -15,18 +15,19 @@ A spell object has the following attributes:
  * classes (List of Lists of String and Integer): A list of classes and spelllevels (e.g. `[["Wizard", 1], ["Sorcerer", 1], ["Bard", 2]]`)
  * verbal (Boolean): True, if the spell has a verbal component
  * somatic (Boolean): True, if the spell has a somatic component
- * AF (Boolean): True, if the spell requires an arcane focus
- * DF (Boolean): True, if the spell requires an divine focus
+ * arcane_focus (Boolean): True, if the spell requires an arcane focus
+ * divine_focus (Boolean): True, if the spell requires an divine focus
  * material (Boolean): True, if the spell has a material component
  * material_text (String): The material or the focus for the spell
- * XP (Boolean): True, if the spell has a XP cost
+ * xp_costs (Boolean): True, if the spell has a XP cost
  * cast_time (String): The casting time of a spell (e.g. `"1 standard action"`)
- * range (String): The range of the spell (e.g. `"close (25 ft. + 5 ft./2 levels)"`)
+ * spell_range (String): The range of the spell (e.g. `"close (25 ft. + 5 ft./2 levels)"`)
+ * effect (String): The effect of the spell (e.g. `"One summened swarm"`)
  * area (String): The area of effect the spell (e.g. `"20-ft.-radius spread"`)
  * target (String): The target of the spell (e.g. `"You"`)
  * duration (String): The duration of the spell (e.g. `"10 min. (D)"`)
- * saving_throw (String): The conditions of a saveing throw (e.g. `"Will negates"`)
- * spell_resistance (String): If the spell has to overcome spell resistance (e.g. `"Yes"`)
+ * save (String): The conditions of a saveing throw (e.g. `"Will negates"`)
+ * spell_res (String): If the spell has to overcome spell resistance (e.g. `"Yes"`)
  * text (String): The actual description of the spell. You can use HTML here. To work well with the templating engine, use `<p>` tags to indicate paragraphs, even if it is only one paragraph.
 
 ## Spellbook
