@@ -8,6 +8,12 @@ First get a local copy of the prd page:
 
     wget -m --no-parent http://paizo.com/pathfinderRPG/prd/
 
+We need an additional spell, which is not downloaded automatically
+    
+    cd paizo.com/pathfinderRPG/prd/advancedClassGuide/spells/
+    wget http://paizo.com/pathfinderRPG/prd/advancedClassGuide/spells/investigateMind.html#
+    cd -
+
 Then run the importscript:
 
     pySpellbook-importpathfinder /path/to/paizo.com pathfinder.json
