@@ -1,4 +1,4 @@
-#File Format
+# File Format
 ## Dataset
 A Dataset is simply a list of spell objects.
 ### Spell
