@@ -1,7 +1,7 @@
 # Generate Datasets
 
 ## Create your own homebrew dataset
-The datasets are just json files. For a detailed look into the file format, see [file format] (fileFormat)
+The datasets are just json files. For a detailed look into the file format, see [file format](fileFormat)
 
 ## Generate the pathfinder prd dataset
 First get a local copy of the prd page:
